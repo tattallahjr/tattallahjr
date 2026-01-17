@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi there, I'm Tony 👋 
 
-<!--
-**tattallahjr/tattallahjr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a finance professional and CFA Level II candidate using Python to improve how financial analysis and investment decisions are made.
 
-Here are some ideas to get you started:
+My work focuses on connecting Python to real-world financial problems — building efficient, repeatable, and scalable analytical systems for portfolio analysis, risk evaluation, and performance measurement.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m especially interested in applying Python within:
+- Portfolio analytics & asset allocation
+- Risk and return analysis
+- Investment research
+- Private wealth & asset management use cases
+
+### What you’ll find here
+- Beginner Python projects
+- Python projects for financial analysis  
+- Jupyter notebooks translating investment concepts into code  
+- Ongoing learning and experimentation with data-driven investing  
+
+📌 Goal: Transition into an investment-focused role where Python enhances research and decision-making.
